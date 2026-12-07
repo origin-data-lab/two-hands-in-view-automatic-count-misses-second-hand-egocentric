@@ -1,0 +1,40 @@
+{
+  "note": 34,
+  "claims": [
+    {
+      "id": "C1",
+      "claim": "automatic two-hand share 46.5% of usable seconds (9.5 h), 44.5–48.2% per day",
+      "status": "Measured",
+      "evidence": [
+        "assets/tables/two_hands_auto_by_day.csv"
+      ]
+    },
+    {
+      "id": "C2",
+      "claim": "by-eye review: two-hand counts confirmed 47/48; one-hand counts showed both hands 40/48",
+      "status": "Preliminary",
+      "evidence": [
+        "assets/tables/manual_review_96_seconds.csv"
+      ]
+    },
+    {
+      "id": "C3",
+      "claim": "both hands in view ≈90.1% (90% range 84.7–94.6), 8.5 of 9.5 h",
+      "status": "Preliminary",
+      "evidence": [
+        "assets/tables/two_hands_estimate.csv"
+      ]
+    }
+  ],
+  "inputs": {
+    "environment": {
+      "python": "3.10",
+      "numpy": "1.x",
+      "pandas": "2.x",
+      "matplotlib": "3.x",
+      "os": "Linux x86_64 (CPU only)",
+      "analysis_date": "2026-12-07"
+    },
+    "recording": "9 bare-hand working days 2026-11-08..12 and 11-22..25, one produce-portioning site, R8 stereo+IMU unit CCC4B2D9B5EA; per-second tables in Field Notes #30 and #32; 96 seconds reviewed by eye from 11-10 and 11-23"
+  }
+}

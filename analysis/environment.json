@@ -1,0 +1,8 @@
+{
+  "python": "3.10",
+  "numpy": "1.x",
+  "pandas": "2.x",
+  "matplotlib": "3.x",
+  "os": "Linux x86_64 (CPU only)",
+  "analysis_date": "2026-12-07"
+}
